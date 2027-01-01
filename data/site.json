@@ -1,0 +1,21 @@
+{
+  "name": "Juma Bakari Kitula",
+  "given_name": "Juma Bakari",
+  "family_name": "Kitula",
+  "short_brand": "Juma Bakari Kitula",
+  "tagline": "AI Agent Engineer & AI Safety Researcher",
+  "base_url": "https://jumaportfolio-sigma.vercel.app",
+  "github_username": "jumakitula",
+  "affiliation": "Marwadi University",
+  "affiliation_full": "Marwadi University, India",
+  "degree": "Bachelor of Science in Artificial Intelligence and Data Science",
+  "nationality": "Tanzanian",
+  "location": "Rajkot, India",
+  "email": "jumakitula0@gmail.com",
+  "profiles": {
+    "linkedin": "https://www.linkedin.com/in/juma-bakari/",
+    "github": "https://github.com/jumakitula"
+  },
+  "og_image": "/assets/images/og-preview.png",
+  "description": "Portfolio and academic research website of Juma Bakari Kitula — AI agent engineer and Artificial Intelligence and Data Science undergraduate at Marwadi University, India."
+}

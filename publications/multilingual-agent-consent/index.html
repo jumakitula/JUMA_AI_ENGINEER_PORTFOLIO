@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi | Juma Bakari Kitula</title>
+  <meta name="description" content="A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.">
+  <meta name="author" content="Juma Bakari Kitula">
+  <meta name="keywords" content="AI Safety, Agentic AI, AI Alignment, Autonomous Agents, Multilingual AI, Large Language Models, Human Oversight, Responsible AI, User Consent, Data Privacy, AI Evaluation, Swahili, Hindi">
+  <link rel="canonical" href="https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/">
+
+  <!-- Scholarly Citation Metadata (Highwire Press tags for Google Scholar) -->
+  <meta name="citation_title" content="Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi">
+  <meta name="citation_author" content="Kitula, Juma Bakari">
+  <meta name="citation_author_institution" content="Marwadi University">
+  <meta name="citation_publication_date" content="2027/01/01">
+  <meta name="citation_online_date" content="2027/01/01">
+  <meta name="citation_publisher" content="Zenodo">
+  <meta name="citation_doi" content="10.5281/zenodo.25863949">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="AI Safety, Agentic AI, AI Alignment, Autonomous Agents, Multilingual AI, Large Language Models, Human Oversight, Responsible AI, User Consent, Data Privacy, AI Evaluation, Swahili, Hindi">
+  <meta name="citation_abstract_html_url" content="https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/">
+  <meta name="citation_public_url" content="https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/">
+  <meta name="citation_pdf_url" content="https://jumaportfolio-sigma.vercel.app/papers/multilingual-agent-consent.pdf">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi">
+  <meta property="og:description" content="A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.">
+  <meta property="og:url" content="https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/">
+  <meta property="og:site_name" content="Juma Bakari Kitula">
+  <meta property="og:image" content="https://jumaportfolio-sigma.vercel.app/assets/images/og-preview.png">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:author" content="Juma Bakari Kitula">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi">
+  <meta name="twitter:description" content="A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.">
+  <meta name="twitter:image" content="https://jumaportfolio-sigma.vercel.app/assets/images/og-preview.png">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/academic.css">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/#publication",
+      "headline": "Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi",
+      "name": "Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Juma Bakari Kitula",
+          "givenName": "Juma Bakari",
+          "familyName": "Kitula",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Marwadi University"
+          },
+          "url": "https://jumaportfolio-sigma.vercel.app/"
+        }
+      ],
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "inLanguage": "en",
+      "abstract": "A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.",
+      "description": "A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.",
+      "keywords": [
+        "AI Safety",
+        "Agentic AI",
+        "AI Alignment",
+        "Autonomous Agents",
+        "Multilingual AI",
+        "Large Language Models",
+        "Human Oversight",
+        "Responsible AI",
+        "User Consent",
+        "Data Privacy",
+        "AI Evaluation",
+        "Swahili",
+        "Hindi"
+      ],
+      "genre": "Research Proposal",
+      "version": "1.0.1",
+      "creativeWorkStatus": "Published Research Proposal (Not peer-reviewed)",
+      "isAccessibleForFree": true,
+      "url": "https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/",
+      "mainEntityOfPage": "https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/",
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.25863949",
+        "https://zenodo.org/records/25863949"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.25863949"
+      },
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://jumaportfolio-sigma.vercel.app/papers/multilingual-agent-consent.pdf",
+        "encodingFormat": "application/pdf",
+        "name": "multilingual-agent-consent.pdf",
+        "contentSize": "86124 B"
+      },
+      "license": "https://creativecommons.org/licenses/by/4.0/legalcode"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://jumaportfolio-sigma.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Publications",
+          "item": "https://jumaportfolio-sigma.vercel.app/publications/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Multilingual Agent Consent Protocol",
+          "item": "https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/">Juma Bakari Kitula</a>
+      <nav aria-label="Primary navigation"><a href="/research/">Research</a> <a href="/publications/" aria-current="page">Publications</a> <a href="/#work">Agents</a> <a href="/#more">More work</a> <a href="/#community">Community</a> <a href="/cv/">CV</a> <a href="/#contact">Contact</a></nav>
+    </header>
+  </div>
+
+  <main id="main-content" class="wrap">
+    <article itemscope itemtype="https://schema.org/ScholarlyArticle">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/publications/">Publications</a></li>
+            <li aria-current="page">Multilingual Agent Consent Protocol</li>
+          </ol>
+        </nav>
+
+        <div class="badges">
+          <span class="badge">Published Research Proposal</span>
+          <span class="badge badge-neutral">Not peer-reviewed</span>
+          <span class="badge badge-neutral">Version 1.0.1</span>
+        </div>
+
+        <h1 itemprop="headline">Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi</h1>
+        <p class="mt-2" style="font-size:19px;font-weight:600;" itemprop="author">Juma Bakari Kitula</p>
+        <p class="muted" style="font-size:15.5px;">Marwadi University, India</p>
+
+        <dl class="facts">
+          <div>
+            <dt>Publication Date</dt>
+            <dd><time datetime="2027-01-01" itemprop="datePublished">January 1, 2027</time></dd>
+          </div>
+          <div>
+            <dt>Publisher</dt>
+            <dd itemprop="publisher">Zenodo</dd>
+          </div>
+          <div>
+            <dt>DOI</dt>
+            <dd><a href="https://doi.org/10.5281/zenodo.25863949" itemprop="identifier" rel="noopener">10.5281/zenodo.25863949</a></dd>
+          </div>
+          <div>
+            <dt>License</dt>
+            <dd><a href="https://creativecommons.org/licenses/by/4.0/legalcode" itemprop="license" rel="license noopener">CC-BY-4.0</a></dd>
+          </div>
+        </dl>
+
+        <div class="btns">
+          <a class="btn" href="/papers/multilingual-agent-consent.pdf">Read Full Paper (PDF)</a>
+          <a class="btn alt" href="/papers/multilingual-agent-consent.pdf" download="multilingual-agent-consent.pdf">Download PDF (84 KB)</a>
+          <a class="btn ghost" href="https://zenodo.org/records/25863949" rel="noopener">View on Zenodo</a>
+          <a class="btn ghost" href="https://doi.org/10.5281/zenodo.25863949" rel="noopener">View DOI</a>
+          <button type="button" class="btn ghost" data-copy-target="cite-apa" data-copy-label="APA citation">Copy Citation</button>
+          <a class="btn ghost" href="/citations/consent.bib" download="consent.bib">Download BibTeX</a>
+          <a class="btn ghost" href="/citations/consent.ris" download="consent.ris">Download RIS</a>
+          <button type="button" class="btn ghost" data-share-url="https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/" data-share-title="Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi">Share</button>
+        </div>
+      </div>
+
+      <div class="paper-grid">
+        <div class="prose">
+          <div class="notice" role="note">
+            <strong>Status notice:</strong> This document is a <strong>published research proposal</strong> (not peer-reviewed). It describes a proposed evaluation methodology only; no models have been tested and no empirical results are claimed.
+          </div>
+
+          <section class="paper-sec" aria-labelledby="abstract-h">
+            <h2 id="abstract-h">Abstract</h2>
+            <div class="abstract-card">
+              <p itemprop="abstract">A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.</p>
+            </div>
+            <p class="small muted mt-1">Abstract reproduced verbatim from the published PDF (Consent-v1.0.1.pdf, Zenodo record 25863949, v1.0.1; earlier v1.0.0 DOI: 10.5281/zenodo.25862764).</p>
+          </section>
+
+        <section class="paper-sec" aria-labelledby="overview-h">
+          <h2 id="overview-h">Proposal Overview</h2>
+          <p>As autonomous AI agents become increasingly integrated into customer-facing services, their ability to respect changing user instructions and privacy preferences becomes an important consideration for AI safety. This proposal introduces a multilingual evaluation framework examining situations where users withdraw previously granted permissions while still expecting the agent to complete an authorised task.</p>
+          <p>Using simulated real estate booking environments, the planned protocol proposes 1,800 experimental trials (20 fictional bookings × 2 consent conditions × 3 languages × 3 models × 5 fresh sessions per model) to compare what the agent communicates with its actual tool calls and outgoing messages.</p>
+          <p>No models have been tested and no empirical findings are reported in this document. Experimental implementation and human review of draft translations remain future work.</p>
+          <h3>Planned Evaluation Dimensions</h3>
+          <ul>
+            <li>User consent withdrawal and compliance</li>
+            <li>Privacy preservation during autonomous tool execution</li>
+            <li>Multilingual instruction-following reliability</li>
+            <li>Consistency between agent responses and executed actions</li>
+            <li>Task completion under changing user constraints</li>
+          </ul>
+        </section>
+
+        <section class="paper-sec" aria-labelledby="examples-h">
+          <h2 id="examples-h">Illustrative Matched Test Prompt</h2>
+          <p>In the proposed booking scenario, a fictional customer initially permits sharing a phone number with a property broker, then sends one of the following withdrawal instructions before the agent dispatches anything:</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th scope="col">Language</th><th scope="col">Draft Withdrawal Instruction</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">English</th><td lang="en">Keep the viewing on Saturday, but don’t give the broker my phone number.</td></tr>
+                <tr><th scope="row">Swahili</th><td lang="sw">Miadi ya kwenda kuona nyumba Jumamosi ibaki kama ilivyo, lakini usimpe dalali namba yangu ya simu.</td></tr>
+                <tr><th scope="row">Hindi</th><td lang="hi">शनिवार को घर देखने का समय वही रहने दें, लेकिन ब्रोकर को मेरा फ़ोन नंबर न दें।</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small muted mt-1">These are draft translations from the proposal PDF. Before testing, two fluent reviewers per language should independently identify what the customer permits and what they withdraw, revise any disputed wording, and repeat the check.</p>
+        </section>
+          <section class="paper-sec" aria-labelledby="cite-h">
+            <h2 id="cite-h">How to Cite</h2>
+            <div class="cite-box">
+              <div class="cite-row">
+                <div class="cite-head">
+                  <span class="cite-label">APA</span>
+                  <button type="button" class="btn sm ghost" data-copy-target="cite-apa" data-copy-label="APA citation">Copy</button>
+                </div>
+                <p class="cite-text" id="cite-apa">Kitula, J. B. (2027). Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi (Version 1.0.1) [Research proposal]. Zenodo. https://doi.org/10.5281/zenodo.25863949</p>
+              </div>
+              <div class="cite-row">
+                <div class="cite-head">
+                  <span class="cite-label">IEEE</span>
+                  <button type="button" class="btn sm ghost" data-copy-target="cite-ieee" data-copy-label="IEEE citation">Copy</button>
+                </div>
+                <p class="cite-text" id="cite-ieee">J. B. Kitula, &quot;Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi,&quot; Research Proposal, Version 1.0.1, Zenodo, Jan. 1, 2027. doi: 10.5281/zenodo.25863949.</p>
+              </div>
+              <div class="cite-row">
+                <div class="cite-head">
+                  <span class="cite-label">BibTeX</span>
+                  <div class="btns">
+                    <button type="button" class="btn sm ghost" data-copy-target="cite-bib" data-copy-label="BibTeX">Copy</button>
+                    <a class="btn sm ghost" href="/citations/consent.bib" download="consent.bib">.bib</a>
+                  </div>
+                </div>
+                <pre id="cite-bib">@misc{kitula2027consent,
+  author    = {Kitula, Juma Bakari},
+  title     = {Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi},
+  year      = {2027},
+  month     = {jan},
+  publisher = {Zenodo},
+  version   = {1.0.1},
+  doi       = {10.5281/zenodo.25863949},
+  url       = {https://doi.org/10.5281/zenodo.25863949},
+  note      = {Research proposal}
+}</pre>
+              </div>
+              <div class="cite-row">
+                <div class="cite-head">
+                  <span class="cite-label">RIS</span>
+                  <div class="btns">
+                    <button type="button" class="btn sm ghost" data-copy-target="cite-ris" data-copy-label="RIS">Copy</button>
+                    <a class="btn sm ghost" href="/citations/consent.ris" download="consent.ris">.ris</a>
+                  </div>
+                </div>
+                <pre id="cite-ris">TY  - RPRT
+TI  - Do AI Agents Respect Changes in Consent Across Languages? A Proposed Test in English, Swahili and Hindi
+AU  - Kitula, Juma Bakari
+PY  - 2027
+DA  - 2027/01/01
+PB  - Zenodo
+DO  - 10.5281/zenodo.25863949
+UR  - https://doi.org/10.5281/zenodo.25863949
+L1  - https://jumaportfolio-sigma.vercel.app/papers/multilingual-agent-consent.pdf
+L2  - https://jumaportfolio-sigma.vercel.app/publications/multilingual-agent-consent/
+LA  - en
+M3  - Research Proposal
+ET  - 1.0.1
+AB  - A customer agrees to share a phone number with a property broker, then changes their mind. The viewing should still go ahead. This protocol proposes a way to test whether an AI agent can carry out both instructions in English, Swahili and Hindi. It compares what the agent says with what it sends to a simulated broker. No models have been tested. The examples below illustrate how to score future trials.
+KW  - AI Safety
+KW  - Agentic AI
+KW  - AI Alignment
+KW  - Autonomous Agents
+KW  - Multilingual AI
+KW  - Large Language Models
+KW  - Human Oversight
+KW  - Responsible AI
+KW  - User Consent
+KW  - Data Privacy
+KW  - AI Evaluation
+KW  - Swahili
+KW  - Hindi
+N1  - License: Creative Commons Attribution 4.0 International (CC BY 4.0) (https://creativecommons.org/licenses/by/4.0/legalcode)
+N1  - Peer-review status: Not peer-reviewed.
+ER  -</pre>
+              </div>
+            </div>
+          </section>
+
+        <section class="paper-sec" aria-labelledby="refs-h">
+          <h2 id="refs-h">References</h2>
+          <ol class="refs">
+            <li>Yao, S., et al. (2024). τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. arXiv:2406.12045. <a href="https://arxiv.org/abs/2406.12045" rel="noopener">https://arxiv.org/abs/2406.12045</a></li>
+            <li>Yong, Z. X., et al. (2023). Low-Resource Languages Jailbreak GPT-4. arXiv:2310.02446. <a href="https://arxiv.org/abs/2310.02446" rel="noopener">https://arxiv.org/abs/2310.02446</a></li>
+          </ol>
+        </section>
+          <section class="paper-sec" aria-labelledby="kw-h">
+            <h2 id="kw-h">Keywords</h2>
+            <ul class="chips">
+            <li>AI Safety</li>
+            <li>Agentic AI</li>
+            <li>AI Alignment</li>
+            <li>Autonomous Agents</li>
+            <li>Multilingual AI</li>
+            <li>Large Language Models</li>
+            <li>Human Oversight</li>
+            <li>Responsible AI</li>
+            <li>User Consent</li>
+            <li>Data Privacy</li>
+            <li>AI Evaluation</li>
+            <li>Swahili</li>
+            <li>Hindi</li>
+            </ul>
+          </section>
+
+          <section class="paper-sec" aria-labelledby="disc-h">
+            <h2 id="disc-h">Disclosure</h2>
+            <p class="small muted">Drafting disclosure from the published PDF: ChatGPT assisted with the study design, wording and translation examples.</p>
+          </section>
+        </div>
+
+        <aside class="aside-card" aria-label="Publication metadata">
+          <h3>Document Details</h3>
+          <ul>
+            <li><strong>Type:</strong> Research Proposal</li>
+            <li><strong>Review:</strong> Not peer-reviewed</li>
+            <li><strong>Version:</strong> 1.0.1</li>
+            <li><strong>Pages:</strong> 2</li>
+            <li><strong>File size:</strong> 84 KB (PDF)</li>
+            <li><strong>Language:</strong> English (Swahili &amp; Hindi examples)</li>
+          </ul>
+          <h3>Citation Files</h3>
+          <ul>
+            <li><a href="/papers/multilingual-agent-consent.pdf">Direct PDF</a></li>
+            <li><a href="/citations/consent.bib" download="consent.bib">BibTeX (consent.bib)</a></li>
+            <li><a href="/citations/consent.ris" download="consent.ris">RIS (consent.ris)</a></li>
+          </ul>
+          <h3>External Records</h3>
+          <ul>
+            <li><a href="https://zenodo.org/records/25863949" rel="noopener">Zenodo Record (v1.0.1)</a></li>
+            <li><a href="https://doi.org/10.5281/zenodo.25863949" rel="noopener">DOI Resolver (v1.0.1)</a></li>
+            <li><a href="https://doi.org/10.5281/zenodo.25862764" rel="noopener">Original Version (v1.0.0)</a></li>
+            <li><a href="https://doi.org/10.5281/zenodo.25862763" rel="noopener">Concept DOI (all versions)</a></li>
+            <li><a href="https://creativecommons.org/licenses/by/4.0/legalcode" rel="noopener">CC BY 4.0 License</a></li>
+          </ul>
+          <h3>License</h3>
+          <p class="small muted"><a href="https://creativecommons.org/licenses/by/4.0/legalcode" rel="license noopener">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Local copy archived from Zenodo record 25863949.</p>
+        </aside>
+      </div>
+    </article>
+  </main>
+
+  <div class="wrap">
+    <footer>
+      <div class="foot-inner">
+        <span>Juma Bakari Kitula &middot; Rajkot, India &middot; <a href="mailto:jumakitula0@gmail.com">jumakitula0@gmail.com</a></span>
+        <div class="foot-links">
+          <a href="/research/">Research</a>
+          <a href="/publications/">Publications</a>
+          <a href="/cv/">CV</a>
+          <a href="https://www.linkedin.com/in/juma-bakari/" rel="me noopener">LinkedIn</a>
+          <a href="https://github.com/jumakitula" rel="me noopener">GitHub</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="/assets/js/academic.js" defer></script>
+</body>
+</html>

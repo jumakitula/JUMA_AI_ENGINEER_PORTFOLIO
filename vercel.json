@@ -1,0 +1,25 @@
+{
+  "trailingSlash": true,
+  "headers": [
+    {
+      "source": "/papers/(.*).pdf",
+      "headers": [
+        { "key": "Content-Type", "value": "application/pdf" },
+        { "key": "Content-Disposition", "value": "inline" },
+        { "key": "X-Robots-Tag", "value": "index, follow" }
+      ]
+    },
+    {
+      "source": "/citations/(.*).bib",
+      "headers": [
+        { "key": "Content-Type", "value": "application/x-bibtex; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/citations/(.*).ris",
+      "headers": [
+        { "key": "Content-Type", "value": "application/x-research-info-systems; charset=utf-8" }
+      ]
+    }
+  ]
+}
